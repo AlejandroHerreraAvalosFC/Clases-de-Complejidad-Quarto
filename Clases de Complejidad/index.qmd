@@ -9,5 +9,13 @@ Quarto es un sistema de publicación científica que permite crear documentos re
 GitHub Pages es un servicio de alojamiento web que permite publicar sitios web directamente desde un repositorio de GitHub, de esta forma podemos alojar el contenido de el material extra y que este sea accesible para cualquier persona.
 
 
+## Notebook LM
+Notebook LM es una aplicación de Google que ayuda a crear notebooks con ayuda de Inteligencia Artificial. De forma personal, la uso para repasar temas de materia que no entiendo, subo libros, notas personales y fotos para poder terminar de entender un tema o para crear guias de estudio como flashcards, resúmenes, videos, etc. Algunas de las preguntas que se usaron para los quizzes se basaron en preguntas que genero la IA en Notebook LM para estudiar.
+
+
 ## Uso de IA
-Se uso la IA para mejorar la presentación de nuestra página en Quarto, arreglar errores y poder implementar los quizzes, los promts usados fueron: 
+Se uso la IA para mejorar la presentación de nuestra página en Quarto, arreglar errores y poder implementar los quizzes, algunos de los promts usados fueron:
+
+- "Quiero agregar un tipo de quizzes rapidos, donde ponga una pregunta y haya multiples opciones para elegir, como lo implmento?, además que otros tipo de actividades tipo kahoot me recomiendas en quarto"
+- "Usando la librería de quizzcon de Quarto, genera un quizz como ejemplo"
+

@@ -198,16 +198,15 @@ window.Quarto = {
   <li><a href="#co-np" id="toc-co-np" class="nav-link" data-scroll-target="#co-np"><span class="header-section-number">4.1.1</span> Co-NP</a></li>
   <li><a href="#co-p" id="toc-co-p" class="nav-link" data-scroll-target="#co-p"><span class="header-section-number">4.1.2</span> Co-P</a></li>
   </ul></li>
-  <li><a href="#co-np-1" id="toc-co-np-1" class="nav-link" data-scroll-target="#co-np-1"><span class="header-section-number">4.2</span> Co-NP</a></li>
-  <li><a href="#definición-alternativa" id="toc-definición-alternativa" class="nav-link" data-scroll-target="#definición-alternativa"><span class="header-section-number">4.3</span> Definición Alternativa</a>
+  <li><a href="#definición-alternativa-de-co-np" id="toc-definición-alternativa-de-co-np" class="nav-link" data-scroll-target="#definición-alternativa-de-co-np"><span class="header-section-number">4.2</span> Definición Alternativa de Co-NP</a>
   <ul class="collapse">
-  <li><a href="#np-vs-co-np" id="toc-np-vs-co-np" class="nav-link" data-scroll-target="#np-vs-co-np"><span class="header-section-number">4.3.1</span> NP vs Co-NP</a></li>
+  <li><a href="#np-vs-co-np" id="toc-np-vs-co-np" class="nav-link" data-scroll-target="#np-vs-co-np"><span class="header-section-number">4.2.1</span> NP vs Co-NP</a></li>
   </ul></li>
-  <li><a href="#caracteristicas-de-co-np" id="toc-caracteristicas-de-co-np" class="nav-link" data-scroll-target="#caracteristicas-de-co-np"><span class="header-section-number">4.4</span> Caracteristicas de Co-NP</a>
+  <li><a href="#caracteristicas-de-co-np" id="toc-caracteristicas-de-co-np" class="nav-link" data-scroll-target="#caracteristicas-de-co-np"><span class="header-section-number">4.3</span> Caracteristicas de Co-NP</a>
   <ul class="collapse">
-  <li><a href="#complemento-de-un-lenguaje-en-np" id="toc-complemento-de-un-lenguaje-en-np" class="nav-link" data-scroll-target="#complemento-de-un-lenguaje-en-np"><span class="header-section-number">4.4.1</span> Complemento de un lenguaje en NP</a></li>
+  <li><a href="#complemento-de-un-lenguaje-en-np" id="toc-complemento-de-un-lenguaje-en-np" class="nav-link" data-scroll-target="#complemento-de-un-lenguaje-en-np"><span class="header-section-number">4.3.1</span> Complemento de un lenguaje en NP</a></li>
   </ul></li>
-  <li><a href="#ejemplos-de-problemas-en-co-np" id="toc-ejemplos-de-problemas-en-co-np" class="nav-link" data-scroll-target="#ejemplos-de-problemas-en-co-np"><span class="header-section-number">4.5</span> Ejemplos de problemas en co-NP</a></li>
+  <li><a href="#ejemplos-de-problemas-en-co-np" id="toc-ejemplos-de-problemas-en-co-np" class="nav-link" data-scroll-target="#ejemplos-de-problemas-en-co-np"><span class="header-section-number">4.4</span> Ejemplos de problemas en co-NP</a></li>
   </ul>
 </nav>
     </div>
@@ -247,34 +246,42 @@ window.Quarto = {
 <p>La clase co-P es el complemento de la clase P, es decir: <span class="math display">\[co-P = \{L | \overline{L} \in P\}\]</span></p>
 </section>
 </section>
-<section id="co-np-1" class="level2" data-number="4.2">
-<h2 data-number="4.2" class="anchored" data-anchor-id="co-np-1"><span class="header-section-number">4.2</span> Co-NP</h2>
-<p>Un problema está en Co-NP si, cuando la respuesta es No, existe una prueba que se puede verificar en tiempo polinomial.</p>
-</section>
-<section id="definición-alternativa" class="level2" data-number="4.3">
-<h2 data-number="4.3" class="anchored" data-anchor-id="definición-alternativa"><span class="header-section-number">4.3</span> Definición Alternativa</h2>
-<p>Sea L un lenguaje sobre <span class="math inline">\(Σ∗\)</span>. Decimos que <span class="math inline">\(L \in coNP\)</span> si existe un polinomio <span class="math inline">\(p\)</span> y una máquina de Turing determinista tal que para toda <span class="math inline">\(x \in \Sigma^*\)</span> se tiene que <span class="math inline">\(x \in L \iff \forall u \in \Sigma^{p(|x|)} M(x, u) = 1\)</span></p>
-<section id="np-vs-co-np" class="level3" data-number="4.3.1">
-<h3 data-number="4.3.1" class="anchored" data-anchor-id="np-vs-co-np"><span class="header-section-number">4.3.1</span> NP vs Co-NP</h3>
+<section id="definición-alternativa-de-co-np" class="level2" data-number="4.2">
+<h2 data-number="4.2" class="anchored" data-anchor-id="definición-alternativa-de-co-np"><span class="header-section-number">4.2</span> Definición Alternativa de Co-NP</h2>
+<p>Sea L un lenguaje sobre <span class="math inline">\(Σ^∗\)</span>. Decimos que <span class="math inline">\(L \in coNP\)</span> si existe un polinomio <span class="math inline">\(p\)</span> y una máquina de Turing determinista tal que para toda <span class="math inline">\(x \in \Sigma^*\)</span> se tiene que <span class="math inline">\(x \in L \iff \forall u \in \Sigma^{p(|x|)} M(x, u) = 1\)</span></p>
+<section id="np-vs-co-np" class="level3" data-number="4.2.1">
+<h3 data-number="4.2.1" class="anchored" data-anchor-id="np-vs-co-np"><span class="header-section-number">4.2.1</span> NP vs Co-NP</h3>
 <ul>
 <li>NP: Si la respuesta es “sí”, existe una prueba rápida de verificar.</li>
 <li>Co-NP: Si la respuesta es “no”, existe una prueba rápida de verificar.</li>
 </ul>
 </section>
 </section>
-<section id="caracteristicas-de-co-np" class="level2" data-number="4.4">
-<h2 data-number="4.4" class="anchored" data-anchor-id="caracteristicas-de-co-np"><span class="header-section-number">4.4</span> Caracteristicas de Co-NP</h2>
-<section id="complemento-de-un-lenguaje-en-np" class="level3" data-number="4.4.1">
-<h3 data-number="4.4.1" class="anchored" data-anchor-id="complemento-de-un-lenguaje-en-np"><span class="header-section-number">4.4.1</span> Complemento de un lenguaje en NP</h3>
-<p>Si un problema X está en NP, su versión con respuestas invertidas <span class="math inline">\(\overline{X}\)</span> está en co-NP</p>
+<section id="caracteristicas-de-co-np" class="level2" data-number="4.3">
+<h2 data-number="4.3" class="anchored" data-anchor-id="caracteristicas-de-co-np"><span class="header-section-number">4.3</span> Caracteristicas de Co-NP</h2>
+<section id="complemento-de-un-lenguaje-en-np" class="level3" data-number="4.3.1">
+<h3 data-number="4.3.1" class="anchored" data-anchor-id="complemento-de-un-lenguaje-en-np"><span class="header-section-number">4.3.1</span> Complemento de un lenguaje en NP</h3>
+<p>Si un problema X está en NP, su versión con respuestas invertidas <span class="math inline">\(\overline{X}\)</span> está en co-NP. Ejemplo:</p>
+<ul>
+<li>Problema de la satisfacibilidad (SAT) está en NP, entonces el problema de la tautología (TAUT) está en co-NP.</li>
+<li>Una gráfica <span class="math inline">\(G\)</span> tiene un ciclo hamiltoniano está en NP, entonces el problema de que <span class="math inline">\(G\)</span> no tiene un ciclo hamiltoniano está en co-NP.</li>
+</ul>
 </section>
 </section>
-<section id="ejemplos-de-problemas-en-co-np" class="level2" data-number="4.5">
-<h2 data-number="4.5" class="anchored" data-anchor-id="ejemplos-de-problemas-en-co-np"><span class="header-section-number">4.5</span> Ejemplos de problemas en co-NP</h2>
+<section id="ejemplos-de-problemas-en-co-np" class="level2" data-number="4.4">
+<h2 data-number="4.4" class="anchored" data-anchor-id="ejemplos-de-problemas-en-co-np"><span class="header-section-number">4.4</span> Ejemplos de problemas en co-NP</h2>
 <ul>
 <li>Problema de la tautología</li>
 <li>Comprobar si un número es primo</li>
 </ul>
+<div class="quizdown">
+# ¿El problema de la 3-no colaración de una gŕafica está en co-NP?
+- [x] Sí
+- [ ] No
+
+&gt; El problema de 3-coloración de una gŕafica está en NP.
+
+</div>
 
 
 </section>

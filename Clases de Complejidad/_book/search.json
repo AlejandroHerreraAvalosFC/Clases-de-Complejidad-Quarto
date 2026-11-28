@@ -64,7 +64,7 @@
     "href": "index.html#uso-de-ia",
     "title": "Clases de Complejidad",
     "section": "Uso de IA",
-    "text": "Uso de IA\nSe uso la IA para mejorar la presentación de nuestra página en Quarto, arreglar errores y poder implementar los quizzes, los promts usados fueron:",
+    "text": "Uso de IA\nSe uso la IA para mejorar la presentación de nuestra página en Quarto, arreglar errores y poder implementar los quizzes, algunos de los promts usados fueron:\n\n“Quiero agregar un tipo de quizzes rapidos, donde ponga una pregunta y haya multiples opciones para elegir, como lo implmento?, además que otros tipo de actividades tipo kahoot me recomiendas en quarto”\n“Usando la librería de quizzcon de Quarto, genera un quizz como ejemplo”",
     "crumbs": [
       "Reporte de Material Extra para la clase de Complejidad Computacional"
     ]
@@ -293,8 +293,8 @@
     "objectID": "Complementos.html#caracteristicas-de-co-np",
     "href": "Complementos.html#caracteristicas-de-co-np",
     "title": "4  Complementos",
-    "section": "4.4 Caracteristicas de Co-NP",
-    "text": "4.4 Caracteristicas de Co-NP\n\n4.4.1 Complemento de un lenguaje en NP\nSi un problema X está en NP, su versión con respuestas invertidas \\(\\overline{X}\\) está en co-NP",
+    "section": "4.3 Caracteristicas de Co-NP",
+    "text": "4.3 Caracteristicas de Co-NP\n\n4.3.1 Complemento de un lenguaje en NP\nSi un problema X está en NP, su versión con respuestas invertidas \\(\\overline{X}\\) está en co-NP. Ejemplo:\n\nProblema de la satisfacibilidad (SAT) está en NP, entonces el problema de la tautología (TAUT) está en co-NP.\nUna gráfica \\(G\\) tiene un ciclo hamiltoniano está en NP, entonces el problema de que \\(G\\) no tiene un ciclo hamiltoniano está en co-NP.",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Complementos</span>"
     ]
@@ -303,8 +303,8 @@
     "objectID": "Complementos.html#ejemplos-de-problemas-en-co-np",
     "href": "Complementos.html#ejemplos-de-problemas-en-co-np",
     "title": "4  Complementos",
-    "section": "4.5 Ejemplos de problemas en co-NP",
-    "text": "4.5 Ejemplos de problemas en co-NP\n\nProblema de la tautología\nComprobar si un número es primo",
+    "section": "4.4 Ejemplos de problemas en co-NP",
+    "text": "4.4 Ejemplos de problemas en co-NP\n\nProblema de la tautología\nComprobar si un número es primo\n\n\n# ¿El problema de la 3-no colaración de una gŕafica está en co-NP?\n- [x] Sí\n- [ ] No\n\n&gt; El problema de 3-coloración de una gŕafica está en NP.",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Complementos</span>"
     ]
@@ -313,8 +313,28 @@
     "objectID": "Complementos.html#definición-alternativa",
     "href": "Complementos.html#definición-alternativa",
     "title": "4  Complementos",
-    "section": "4.3 Definición Alternativa",
-    "text": "4.3 Definición Alternativa\nSea L un lenguaje sobre \\(Σ∗\\). Decimos que \\(L \\in coNP\\) si existe un polinomio \\(p\\) y una máquina de Turing determinista tal que para toda \\(x \\in \\Sigma^*\\) se tiene que \\(x \\in L \\iff \\forall u \\in \\Sigma^{p(|x|)} M(x, u) = 1\\)\n\n4.3.1 NP vs Co-NP\n\nNP: Si la respuesta es “sí”, existe una prueba rápida de verificar.\nCo-NP: Si la respuesta es “no”, existe una prueba rápida de verificar.",
+    "section": "4.2 Definición Alternativa",
+    "text": "4.2 Definición Alternativa\nSea L un lenguaje sobre \\(Σ∗\\). Decimos que \\(L \\in coNP\\) si existe un polinomio \\(p\\) y una máquina de Turing determinista tal que para toda \\(x \\in \\Sigma^*\\) se tiene que \\(x \\in L \\iff \\forall u \\in \\Sigma^{p(|x|)} M(x, u) = 1\\)\n\n4.2.1 NP vs Co-NP\n\nNP: Si la respuesta es “sí”, existe una prueba rápida de verificar.\nCo-NP: Si la respuesta es “no”, existe una prueba rápida de verificar.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Complementos</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#notebook-lm",
+    "href": "index.html#notebook-lm",
+    "title": "Clases de Complejidad",
+    "section": "Notebook LM",
+    "text": "Notebook LM\nNotebook LM es una aplicación de Google que ayuda a crear notebooks con ayuda de Inteligencia Artificial. De forma personal, la uso para repasar temas de materia que no entiendo, subo libros, notas personales y fotos para poder terminar de entender un tema o para crear guias de estudio como flashcards, resúmenes, videos, etc. Algunas de las preguntas que se usaron para los quizzes se basaron en preguntas que genero la IA en Notebook LM para estudiar.",
+    "crumbs": [
+      "Reporte de Material Extra para la clase de Complejidad Computacional"
+    ]
+  },
+  {
+    "objectID": "Complementos.html#definición-alternativa-de-co-np",
+    "href": "Complementos.html#definición-alternativa-de-co-np",
+    "title": "4  Complementos",
+    "section": "4.2 Definición Alternativa de Co-NP",
+    "text": "4.2 Definición Alternativa de Co-NP\nSea L un lenguaje sobre \\(Σ^∗\\). Decimos que \\(L \\in coNP\\) si existe un polinomio \\(p\\) y una máquina de Turing determinista tal que para toda \\(x \\in \\Sigma^*\\) se tiene que \\(x \\in L \\iff \\forall u \\in \\Sigma^{p(|x|)} M(x, u) = 1\\)\n\n4.2.1 NP vs Co-NP\n\nNP: Si la respuesta es “sí”, existe una prueba rápida de verificar.\nCo-NP: Si la respuesta es “no”, existe una prueba rápida de verificar.",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Complementos</span>"
     ]

@@ -19,11 +19,9 @@ $$co-NP = \{L | \overline{L} \in NP\}$$
 La clase co-P es el complemento de la clase P, es decir:
 $$co-P = \{L | \overline{L} \in P\}$$   
 
-## Co-NP
-Un problema está en Co-NP si, cuando la respuesta es No, existe una prueba que se puede verificar en tiempo polinomial.
 
-## Definición Alternativa
-Sea L un lenguaje sobre $Σ∗$. Decimos que $L \in coNP$ si existe un polinomio $p$ y una máquina de Turing determinista tal que para toda $x \in \Sigma^*$ se tiene que $x \in L \iff \forall u \in \Sigma^{p(|x|)} M(x, u) = 1$
+## Definición Alternativa de Co-NP
+Sea L un lenguaje sobre $Σ^∗$. Decimos que $L \in coNP$ si existe un polinomio $p$ y una máquina de Turing determinista tal que para toda $x \in \Sigma^*$ se tiene que $x \in L \iff \forall u \in \Sigma^{p(|x|)} M(x, u) = 1$
 
 ### NP vs Co-NP
 - NP: Si la respuesta es "sí", existe una prueba rápida de verificar.
@@ -31,8 +29,21 @@ Sea L un lenguaje sobre $Σ∗$. Decimos que $L \in coNP$ si existe un polinomio
 
 ## Caracteristicas de Co-NP
 ### Complemento de un lenguaje en NP
- Si un problema X está en NP, su versión con respuestas invertidas $\overline{X}$ está en co-NP
+ Si un problema X está en NP, su versión con respuestas invertidas $\overline{X}$ está en co-NP. Ejemplo:
+
+
+- Problema de la satisfacibilidad (SAT) está en NP, entonces el problema de la tautología (TAUT) está en co-NP.
+- Una gráfica $G$ tiene un ciclo hamiltoniano está en NP, entonces el problema de que $G$ no tiene un ciclo hamiltoniano está en co-NP. 
 
 ## Ejemplos de problemas en co-NP
 - Problema de la tautología
 - Comprobar si un número es primo
+
+```quizdown
+# ¿El problema de la 3-no colaración de una gŕafica está en co-NP?
+- [x] Sí
+- [ ] No
+
+> El problema de 3-coloración de una gŕafica está en NP.
+
+```
