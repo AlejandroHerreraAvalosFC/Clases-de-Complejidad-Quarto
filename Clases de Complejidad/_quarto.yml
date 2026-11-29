@@ -11,12 +11,14 @@ book:
     - P.qmd
     - NP.qmd
     - Complementos.qmd
-    - Resumen.qmd
+    - final.qmd
+    - references.qmd
 
 filters:
   - quizdown
 
 bibliography: references.bib
+nocite: '@*'
 
 format:
   html:

@@ -14,7 +14,9 @@ la clase NP se define como: $$NP = ∪_{c>0}NTIME(n^c)$$
 ## Definición Alternativa
 $L$ está en $NP$ si existe un polinomio $p$ y una máquina de Turing $M$ de tiempo polinomial tal que $\forall x \in \{0, 1\}$, $$x \in L \iff \exists u \in \{0, 1\}^{p(|x|)} \text{ tal que }M(x, u) = 1$$.
 
-> $u$ es un certificado, un certificado es una prueba de que $x$ pertenece a $L$. $M$ es una máquina verificadora, que verifica si el certificado es correcto.
+> $u$ es un certificado, un certificado es una prueba de que $x$ pertenece a $L$. 
+
+> $M$ es una máquina verificadora, que verifica si el certificado es correcto.
 
 >Ambas definiciones son equivalentes.
 

@@ -26,20 +26,3 @@ Los problemas tratables son aquellos que pueden resolverse en un tiempo polinomi
 
 ## Problemas Intratables
 Los problemas intratables son aquellos que no pueden resolverse en un tiempo polinomial, es decir, el tiempo de ejecución del algoritmo crece más rápido que cualquier función polinomial.
-
-```quizdown
-# ¿La complejidad del algoritmo de 
-
-- [x] `quarto add`
-- [ ] `quarto install`
-- [ ] `quarto get`
-
-> `quarto add` descarga y coloca la extensión en `_extensions`.
-# ¿Qué función instala una extensión en Quarto?
-
-- [x] `quarto add`
-- [ ] `quarto install`
-- [ ] `quarto get`
-
-> `quarto add` descarga y coloca la extensión en `_extensions`.
-```

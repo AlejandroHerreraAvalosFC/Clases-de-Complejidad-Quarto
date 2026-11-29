@@ -26,7 +26,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -36,7 +55,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./Resumen.html" rel="next">
+<link href="./final.html" rel="next">
 <link href="./NP.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -179,8 +198,14 @@ window.Quarto = {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./Resumen.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Resumen de Clases de Complejidad</span></span></a>
+  <a href="./final.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Quizz Final</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
   </div>
 </li>
     </ul>
@@ -236,7 +261,7 @@ window.Quarto = {
 <section id="complemento-de-una-clase-de-complejidad-co-c" class="level2" data-number="4.1">
 <h2 data-number="4.1" class="anchored" data-anchor-id="complemento-de-una-clase-de-complejidad-co-c"><span class="header-section-number">4.1</span> Complemento de una Clase de Complejidad <span class="math inline">\(co-C\)</span></h2>
 <p>Sea C una clase de complejidad, definimos el complemento de C como: <span class="math display">\[co-C = \{L | \overline{L} \in C\}\]</span></p>
-<p>En pocas palabras, un problema de decisión <span class="math inline">\(L\)</span> pertenece a co-C si y solo si su problema complementario <span class="math inline">\(\overline{L}\)</span> pertenece a la clase <span class="math inline">\(C\)</span>.</p>
+<p>En pocas palabras, un lenguaje <span class="math inline">\(L\)</span> pertenece a co-C si y solo si su complemento (lenguaje) <span class="math inline">\(\overline{L}\)</span> pertenece a la clase <span class="math inline">\(C\)</span>, de manera informal: <span class="math inline">\(L\)</span> dice SÍ, <span class="math inline">\(\overline{L}\)</span> dice NO, y si <span class="math inline">\(L\)</span> dice NO, <span class="math inline">\(\overline{L}\)</span> dice SÍ.</p>
 <section id="co-np" class="level3" data-number="4.1.1">
 <h3 data-number="4.1.1" class="anchored" data-anchor-id="co-np"><span class="header-section-number">4.1.1</span> Co-NP</h3>
 <p>La clase co-NP es el complemento de la clase NP, es decir: <span class="math display">\[co-NP = \{L | \overline{L} \in NP\}\]</span></p>
@@ -281,9 +306,42 @@ window.Quarto = {
 
 &gt; El problema de 3-coloración de una gŕafica está en NP.
 
+# La afirmación  $\text{P} \subseteq (\text{NP} \cap \text{coNP})$ es correcta?
+- [x] Sí
+- [ ] No
+
+&gt; Si un problema está en P entonces su complemento también se resuelve en tiempo polinomial  
+
+# ¿Que podemos decir de   $\text{P} = (\text{NP} \cap \text{coNP})$?
+- [ ] Se cumple.
+- [ ] No se cumple.
+- [x] No se sabe.
+
+&gt; Es un problema abierto. 
+
 </div>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-geeksforgeeks_complexity_classes" class="csl-entry" role="listitem">
+GeeksforGeeks. 2025. <em>P, <span>NP</span>, <span>CoNP</span>, <span>NP</span> Hard and <span>NP</span> Complete | Complexity Classes</em>. <a href="https://www.geeksforgeeks.org/dsa/types-of-complexity-classes-p-np-conp-np-hard-and-np-complete/" class="uri">Https://www.geeksforgeeks.org/dsa/types-of-complexity-classes-p-np-conp-np-hard-and-np-complete/</a>.
+</div>
+<div id="ref-notas_complejidad" class="csl-entry" role="listitem">
+Herrera Avalos, Julio Alejandro. 2026. <em>Notas de Clase: Complejidad Computacional</em>. Apuntes personales.
+</div>
+<div id="ref-Complementos" class="csl-entry" role="listitem">
+Oscar., Constantino Hérnandez. 2026a. <em>Clase Complementos</em>. Diapositiva. Clase de Complejidad Computacional FC, UNAM.
+</div>
+<div id="ref-Clase_NP" class="csl-entry" role="listitem">
+Oscar., Constantino Hérnandez. 2026b. <em>Clase NP</em>. Diapositiva. Clase de Complejidad Computacional FC, UNAM.
+</div>
+<div id="ref-Clase_P" class="csl-entry" role="listitem">
+Oscar., Constantino Hérnandez. 2026c. <em>Clase p</em>. Diapositiva. Clase de Complejidad Computacional FC, UNAM.
+</div>
+<div id="ref-Clas_P" class="csl-entry" role="listitem">
+Oscar., Constantino Hérnandez. 2026d. <em>Clasificación de Problemas</em>. Diapositiva. Clase de Complejidad Computacional FC, UNAM.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->
@@ -770,8 +828,8 @@ window.Quarto = {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./Resumen.html" class="pagination-link" aria-label="Resumen de Clases de Complejidad">
-        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Resumen de Clases de Complejidad</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./final.html" class="pagination-link" aria-label="Quizz Final">
+        <span class="nav-page-text">Quizz Final</span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

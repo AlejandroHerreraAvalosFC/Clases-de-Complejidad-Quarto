@@ -1,0 +1,51 @@
+# Quizz Final {.unnumbered}
+Para terminar responde este quizz para comprobar que los conceptos esten claros
+
+```quizdown
+# ¿Cual es la diferencia entre P y NP?
+- [ ] P es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing determinista en tiempo acotado por una **constante** y NP es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing no determinista en tiempo acotado por un polinomio en el tamaño de la entrada .
+
+- [x] P es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing determinista en tiempo acotado por un **polinomio** en el tamaño de la entrada y NP es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing no determinista en tiempo acotado por un polinomio en el tamaño de la entrada.
+- [ ] P es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing determinista en tiempo acotado por un polinomio en el tamaño de la entrada y NP es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing no determinista en tiempo acotado por una **constante**.
+
+> $P \subseteq NP$
+
+# ¿Que es un verificador?
+- [ ] Un verificador es un algoritmo que resuelve un problema en tiempo polinomial.
+- [x] Un verificador es un algoritmo que verifica si una solución candidata es correcta en tiempo polinomial.
+- [ ] Un verificador es un algoritmo que resuelve un problema en tiempo exponencial.
+
+> Su nombre lo dice.
+
+# Si un lenjuage $L$ esta en P, ¿entonces?
+- [x] $L$ esta en NP
+- [ ] $L$ esta en co-NP
+- [x] $\overline{L}$ esta en P
+
+> Hay más de una respuesta correcta.
+
+# ¿Que problema no esta en P?
+- [ ] Encontrar el camino más corto en una gráfica
+- [x] Problema de la satisfacibilidad booleana (SAT)
+
+> Recuerda una pregunta en el quizz de P.
+
+# ¿Cual es correcto $P\subseteq NP$ o $NP\subseteq P$?
+- [x] $P\subseteq NP$
+- [ ] $NP\subseteq P$
+
+> Checa las definiciones de P y NP.
+
+# ¿$P=NP$?
+- [ ] Sí
+- [ ] No
+- [x] No se sabe
+
+> Puede ser, no lo se :/
+
+# Es verdad que $P\subseteq NP\cap coNP$?
+- [x] Sí
+- [ ] No
+
+> Invertir la respuesta de un problema en P tambien es polinomial.
+```

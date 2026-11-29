@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "Clases de Complejidad",
     "section": "",
-    "text": "Reporte de Material Extra para la clase de Complejidad Computacional\nLa actividad consiste en realizar un material extra para un tema de nuestra elección, en micaso fue el tema de Clases de Complejidad.",
+    "text": "Reporte de Material Extra para la clase de Complejidad Computacional\nLa actividad consiste en realizar un material extra para un tema de nuestra elección, en mi caso fue el tema de Clases de Complejidad.",
     "crumbs": [
       "Reporte de Material Extra para la clase de Complejidad Computacional"
     ]
@@ -34,7 +34,7 @@
     "href": "references.html",
     "title": "References",
     "section": "",
-    "text": "Knuth, Donald E. 1984. “Literate Programming.” Comput.\nJ. (USA) 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
+    "text": "GeeksforGeeks. 2025. P, NP, CoNP,\nNP Hard and NP Complete | Complexity\nClasses. Https://www.geeksforgeeks.org/dsa/types-of-complexity-classes-p-np-conp-np-hard-and-np-complete/.\n\n\nHerrera Avalos, Julio Alejandro. 2026. Notas de Clase: Complejidad\nComputacional. Apuntes personales.\n\n\nMartínez Sandoval, Leonardo Ignacio. 2022. Clases de Complejidad y\nP Vs. NP. Https://madi.nekomath.com/P5/ReduccionesPvsNP.html.\n\n\nOscar., Constantino Hérnandez. 2026a. Clase Complementos.\nDiapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026b. Clase NP. Diapositiva.\nClase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026c. Clase p. Diapositiva.\nClase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026d. Clasificación de\nProblemas. Diapositiva. Clase de Complejidad Computacional FC,\nUNAM.",
     "crumbs": [
       "References"
     ]
@@ -64,7 +64,7 @@
     "href": "index.html#uso-de-ia",
     "title": "Clases de Complejidad",
     "section": "Uso de IA",
-    "text": "Uso de IA\nSe uso la IA para mejorar la presentación de nuestra página en Quarto, arreglar errores y poder implementar los quizzes, algunos de los promts usados fueron:\n\n“Quiero agregar un tipo de quizzes rapidos, donde ponga una pregunta y haya multiples opciones para elegir, como lo implmento?, además que otros tipo de actividades tipo kahoot me recomiendas en quarto”\n“Usando la librería de quizzcon de Quarto, genera un quizz como ejemplo”",
+    "text": "Uso de IA\nSe uso la IA para mejorar la presentación de nuestra página en Quarto, arreglar errores y poder implementar los quizzes, algunos de los promts usados fueron:\n\n“Quiero agregar un tipo de quizzes rapidos, donde ponga una pregunta y haya multiples opciones para elegir, como lo implmento?, además que otros tipo de actividades tipo kahoot me recomiendas en quarto”\n“Usando la librería de quizzcon de Quarto, genera un quizz como ejemplo”\n\nAdemás se uso la herramienta de Notebook LM, es una herramienta que uso para complemnetar mi estudio en base a notas propias, fotos y libros, me ayude para terminar de explicar conceptos, cosas que no tenia claras o para comprobar dudas que tenía.",
     "crumbs": [
       "Reporte de Material Extra para la clase de Complejidad Computacional"
     ]
@@ -114,7 +114,7 @@
     "href": "Clasificación de Problemas.html#problemas-intratables",
     "title": "1  Clasificación De Problemas",
     "section": "1.4 Problemas Intratables",
-    "text": "1.4 Problemas Intratables\nLos problemas intratables son aquellos que no pueden resolverse en un tiempo polinomial, es decir, el tiempo de ejecución del algoritmo crece más rápido que cualquier función polinomial.\n\n# ¿La complejidad del algoritmo de \n\n- [x] `quarto add`\n- [ ] `quarto install`\n- [ ] `quarto get`\n\n&gt; `quarto add` descarga y coloca la extensión en `_extensions`.\n# ¿Qué función instala una extensión en Quarto?\n\n- [x] `quarto add`\n- [ ] `quarto install`\n- [ ] `quarto get`\n\n&gt; `quarto add` descarga y coloca la extensión en `_extensions`.",
+    "text": "1.4 Problemas Intratables\nLos problemas intratables son aquellos que no pueden resolverse en un tiempo polinomial, es decir, el tiempo de ejecución del algoritmo crece más rápido que cualquier función polinomial.\n\n\n\n\nGeeksforGeeks. 2025. P, NP, CoNP, NP Hard and NP Complete | Complexity Classes. Https://www.geeksforgeeks.org/dsa/types-of-complexity-classes-p-np-conp-np-hard-and-np-complete/.\n\n\nHerrera Avalos, Julio Alejandro. 2026. Notas de Clase: Complejidad Computacional. Apuntes personales.\n\n\nMartínez Sandoval, Leonardo Ignacio. 2022. Clases de Complejidad y P Vs. NP. Https://madi.nekomath.com/P5/ReduccionesPvsNP.html.\n\n\nOscar., Constantino Hérnandez. 2026a. Clase Complementos. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026b. Clase NP. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026c. Clase p. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026d. Clasificación de Problemas. Diapositiva. Clase de Complejidad Computacional FC, UNAM.",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>Clasificación De Problemas</span>"
     ]
@@ -164,7 +164,7 @@
     "href": "P.html#ejemplos",
     "title": "2  Clase P",
     "section": "2.4 Ejemplos",
-    "text": "2.4 Ejemplos\n\nRecorrer un grafo\nBuscar un elemento\nOrdenar una lista de elementos\n\n\n# ¿Encontrar el camino más corto en un grafo es un problema en P?\n\n- [x] Sí\n- [ ] No\n\n&gt; El algoritmo más conocido es Dijkstra el cual su complejidad es ...\n\n# ¿Un algoritmo cuya complejidad es $O(n^n)$ esta dentro de P?\n\n- [ ] Sí\n- [x] No\n\n&gt; Un algoritmo cuya complejidad no es polinomial no está dentro de P.\n\n# ¿Resolver un sudoku es un problema en P?\n\n- [ ] Sí\n- [x] No\n\n&gt; Verficar si un sudoku resuelto es correcto es un problema en P.",
+    "text": "2.4 Ejemplos\n\nRecorrer un grafo\nBuscar un elemento\nOrdenar una lista de elementos\n\n\n# ¿Encontrar el camino más corto en un grafo es un problema en P?\n\n- [x] Sí\n- [ ] No\n\n&gt; El algoritmo más conocido es Dijkstra el cual su complejidad es ...\n\n# ¿Un algoritmo cuya complejidad es $O(n^n)$ esta dentro de P?\n\n- [ ] Sí\n- [x] No\n\n&gt; Un algoritmo cuya complejidad no es polinomial no está dentro de P.\n\n# ¿Resolver un sudoku es un problema en P?\n\n- [ ] Sí\n- [x] No\n\n&gt; Verficar si un sudoku resuelto es correcto es un problema en P.\n\n\n\n\n\n\n\nGeeksforGeeks. 2025. P, NP, CoNP, NP Hard and NP Complete | Complexity Classes. Https://www.geeksforgeeks.org/dsa/types-of-complexity-classes-p-np-conp-np-hard-and-np-complete/.\n\n\nHerrera Avalos, Julio Alejandro. 2026. Notas de Clase: Complejidad Computacional. Apuntes personales.\n\n\nMartínez Sandoval, Leonardo Ignacio. 2022. Clases de Complejidad y P Vs. NP. Https://madi.nekomath.com/P5/ReduccionesPvsNP.html.\n\n\nOscar., Constantino Hérnandez. 2026a. Clase Complementos. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026b. Clase NP. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026c. Clase p. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026d. Clasificación de Problemas. Diapositiva. Clase de Complejidad Computacional FC, UNAM.",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Clase P</span>"
     ]
@@ -182,11 +182,11 @@
   {
     "objectID": "Resumen.html",
     "href": "Resumen.html",
-    "title": "5  Resumen de Clases de Complejidad",
+    "title": "5  Quizz Final",
     "section": "",
-    "text": "# ¿Cual es correcto $P\\subseteq NP$ o $NP\\subseteq P$?\n- [x] $P\\subseteq NP$\n- [ ] $NP\\subseteq P$\n&gt; Checa las definiciones de P y NP.\n\n# ¿P=NP?\n- [ ] Sí\n- [ ] No\n- [x] No se sabe\n&gt; Puede ser, no lo se :/",
+    "text": "Para terminar responde este quizz para comprobar que los conceptos esten claros\n\n# ¿Cual es la diferencia entre P y NP?\n- [ ] P es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing determinista en tiempo acotado por una **constante** y NP es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing no determinista en tiempo acotado por un polinomio en el tamaño de la entrada .\n\n- [x] P es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing determinista en tiempo acotado por un **polinomio** en el tamaño de la entrada y NP es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing no determinista en tiempo acotado por un polinomio en el tamaño de la entrada.\n- [ ] P es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing determinista en tiempo acotado por un polinomio en el tamaño de la entrada y NP es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing no determinista en tiempo acotado por una **constante**.\n\n&gt; $P \\subseteq NP$\n\n# ¿Que es un verificador?\n- [ ] Un verificador es un algoritmo que resuelve un problema en tiempo polinomial.\n- [x] Un verificador es un algoritmo que verifica si una solución candidata es correcta en tiempo polinomial.\n- [ ] Un verificador es un algoritmo que resuelve un problema en tiempo exponencial.\n\n&gt; Su nombre lo dice.\n\n# Si un lenjuage $L$ esta en P, ¿entonces?\n- [x] $L$ esta en NP\n- [ ] $L$ esta en co-NP\n- [x] $\\overline{L}$ esta en P\n\n&gt; Hay más de una respuesta correcta.\n\n# ¿Cual es correcto $P\\subseteq NP$ o $NP\\subseteq P$?\n- [x] $P\\subseteq NP$\n- [ ] $NP\\subseteq P$\n\n&gt; Checa las definiciones de P y NP.\n\n# ¿$P=NP$?\n- [ ] Sí\n- [ ] No\n- [x] No se sabe\n\n&gt; Puede ser, no lo se :/\n\n# Es verdad que $P\\subseteq NP\\cap coNP$?\n- [x] Sí\n- [ ] No\n\n&gt; Invertir la respuesta de un problema en P tambien es polinomial.",
     "crumbs": [
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Resumen de Clases de Complejidad</span>"
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Quizz Final</span>"
     ]
   },
   {
@@ -224,7 +224,7 @@
     "href": "NP.html#definición-alternativa",
     "title": "3  Clase NP",
     "section": "3.3 Definición Alternativa",
-    "text": "3.3 Definición Alternativa\n\\(L\\) está en \\(NP\\) si existe un polinomio \\(p\\) y una máquina de Turing \\(M\\) de tiempo polinomial tal que \\(\\forall x \\in \\{0, 1\\}\\), \\[x \\in L \\iff \\exists u \\in \\{0, 1\\}^{p(|x|)} \\text{ tal que }M(x, u) = 1\\].\n\n\\(u\\) es un certificado, un certificado es una prueba de que \\(x\\) pertenece a \\(L\\). \\(M\\) es una máquina verificadora, que verifica si el certificado es correcto.\n\n\nAmbas definiciones son equivalentes.",
+    "text": "3.3 Definición Alternativa\n\\(L\\) está en \\(NP\\) si existe un polinomio \\(p\\) y una máquina de Turing \\(M\\) de tiempo polinomial tal que \\(\\forall x \\in \\{0, 1\\}\\), \\[x \\in L \\iff \\exists u \\in \\{0, 1\\}^{p(|x|)} \\text{ tal que }M(x, u) = 1\\].\n\n\\(u\\) es un certificado, un certificado es una prueba de que \\(x\\) pertenece a \\(L\\).\n\n\n\\(M\\) es una máquina verificadora, que verifica si el certificado es correcto.\n\n\nAmbas definiciones son equivalentes.",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Clase NP</span>"
     ]
@@ -244,7 +244,7 @@
     "href": "NP.html#ejemplos",
     "title": "3  Clase NP",
     "section": "3.5 Ejemplos",
-    "text": "3.5 Ejemplos\n\nProblema del viajante de comercio\nProblema de la mochila\nProblema de satisfacibilidad booleana (SAT)\n\n\n# ¿El problema de coloración de grafos está en NP?\n- [x] Sí\n- [ ] No\n\n&gt; Existe un algoritmo polinomial que verifica si una asignación de colores es válida.\n\n# ¿Cual es la idea central de un certificado en NP?\n- [ ] Un certificado es una solución candidata que puede ser verificada en tiempo polinomial\n- [x] Un certificado es una prueba que permite verificar si un ejemplar pertenece a un lenguaje en tiempo polinomial.\n- [ ] Un algoritmo en tiempo polinomial.\n\n&gt; Comprueba de forma rápida\n\n# ¿Factorizar un número primo es un problema en NP?\n- [ ] Sí\n- [x] No\n\n&gt; No hay un algoritmo polinomial conocido que factorice un número primo.",
+    "text": "3.5 Ejemplos\n\nProblema del viajante de comercio\nProblema de la mochila\nProblema de satisfacibilidad booleana (SAT)\n\n\n# ¿El problema de coloración de grafos está en NP?\n- [x] Sí\n- [ ] No\n\n&gt; Existe un algoritmo polinomial que verifica si una asignación de colores es válida.\n\n# ¿Cual es la idea central de un certificado en NP?\n- [ ] Un certificado es una solución candidata que puede ser verificada en tiempo polinomial\n- [x] Un certificado es una prueba que permite verificar si un ejemplar pertenece a un lenguaje en tiempo polinomial.\n- [ ] Un algoritmo en tiempo polinomial.\n\n&gt; Comprueba de forma rápida\n\n# ¿Factorizar un número primo es un problema en NP?\n- [ ] Sí\n- [x] No\n\n&gt; No hay un algoritmo polinomial conocido que factorice un número primo.\n\n\n\n\n\nGeeksforGeeks. 2025. P, NP, CoNP, NP Hard and NP Complete | Complexity Classes. Https://www.geeksforgeeks.org/dsa/types-of-complexity-classes-p-np-conp-np-hard-and-np-complete/.\n\n\nHerrera Avalos, Julio Alejandro. 2026. Notas de Clase: Complejidad Computacional. Apuntes personales.\n\n\nMartínez Sandoval, Leonardo Ignacio. 2022. Clases de Complejidad y P Vs. NP. Https://madi.nekomath.com/P5/ReduccionesPvsNP.html.\n\n\nOscar., Constantino Hérnandez. 2026a. Clase Complementos. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026b. Clase NP. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026c. Clase p. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026d. Clasificación de Problemas. Diapositiva. Clase de Complejidad Computacional FC, UNAM.",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Clase NP</span>"
     ]
@@ -254,7 +254,7 @@
     "href": "Complementos.html",
     "title": "4  Complementos",
     "section": "",
-    "text": "4.1 Complemento de una Clase de Complejidad \\(co-C\\)\nPara un lenguaje L con un alfabeto \\(\\Sigma\\), denotamos por \\(\\overline{L}\\) el complemento de \\(L\\), el lenguaje \\(\\Sigma^* - L\\)\nSea C una clase de complejidad, definimos el complemento de C como: \\[co-C = \\{L | \\overline{L} \\in C\\}\\]\nEn pocas palabras, un problema de decisión \\(L\\) pertenece a co-C si y solo si su problema complementario \\(\\overline{L}\\) pertenece a la clase \\(C\\).",
+    "text": "4.1 Complemento de una Clase de Complejidad \\(co-C\\)\nPara un lenguaje L con un alfabeto \\(\\Sigma\\), denotamos por \\(\\overline{L}\\) el complemento de \\(L\\), el lenguaje \\(\\Sigma^* - L\\)\nSea C una clase de complejidad, definimos el complemento de C como: \\[co-C = \\{L | \\overline{L} \\in C\\}\\]\nEn pocas palabras, un lenguaje \\(L\\) pertenece a co-C si y solo si su complemento (lenguaje) \\(\\overline{L}\\) pertenece a la clase \\(C\\), de manera informal: \\(L\\) dice SÍ, \\(\\overline{L}\\) dice NO, y si \\(L\\) dice NO, \\(\\overline{L}\\) dice SÍ.",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Complementos</span>"
     ]
@@ -304,7 +304,7 @@
     "href": "Complementos.html#ejemplos-de-problemas-en-co-np",
     "title": "4  Complementos",
     "section": "4.4 Ejemplos de problemas en co-NP",
-    "text": "4.4 Ejemplos de problemas en co-NP\n\nProblema de la tautología\nComprobar si un número es primo\n\n\n# ¿El problema de la 3-no colaración de una gŕafica está en co-NP?\n- [x] Sí\n- [ ] No\n\n&gt; El problema de 3-coloración de una gŕafica está en NP.",
+    "text": "4.4 Ejemplos de problemas en co-NP\n\nProblema de la tautología\nComprobar si un número es primo\n\n\n# ¿El problema de la 3-no colaración de una gŕafica está en co-NP?\n- [x] Sí\n- [ ] No\n\n&gt; El problema de 3-coloración de una gŕafica está en NP.\n\n# La afirmación  $\\text{P} \\subseteq (\\text{NP} \\cap \\text{coNP})$ es correcta?\n- [x] Sí\n- [ ] No\n\n&gt; Si un problema está en P entonces su complemento también se resuelve en tiempo polinomial  \n\n# ¿Que podemos decir de   $\\text{P} = (\\text{NP} \\cap \\text{coNP})$?\n- [ ] Se cumple.\n- [ ] No se cumple.\n- [x] No se sabe.\n\n&gt; Es un problema abierto. \n\n\n\n\n\n\nGeeksforGeeks. 2025. P, NP, CoNP, NP Hard and NP Complete | Complexity Classes. Https://www.geeksforgeeks.org/dsa/types-of-complexity-classes-p-np-conp-np-hard-and-np-complete/.\n\n\nHerrera Avalos, Julio Alejandro. 2026. Notas de Clase: Complejidad Computacional. Apuntes personales.\n\n\nOscar., Constantino Hérnandez. 2026a. Clase Complementos. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026b. Clase NP. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026c. Clase p. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026d. Clasificación de Problemas. Diapositiva. Clase de Complejidad Computacional FC, UNAM.",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Complementos</span>"
     ]
@@ -337,6 +337,36 @@
     "text": "4.2 Definición Alternativa de Co-NP\nSea L un lenguaje sobre \\(Σ^∗\\). Decimos que \\(L \\in coNP\\) si existe un polinomio \\(p\\) y una máquina de Turing determinista tal que para toda \\(x \\in \\Sigma^*\\) se tiene que \\(x \\in L \\iff \\forall u \\in \\Sigma^{p(|x|)} M(x, u) = 1\\)\n\n4.2.1 NP vs Co-NP\n\nNP: Si la respuesta es “sí”, existe una prueba rápida de verificar.\nCo-NP: Si la respuesta es “no”, existe una prueba rápida de verificar.",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Complementos</span>"
+    ]
+  },
+  {
+    "objectID": "Resumen.html#p",
+    "href": "Resumen.html#p",
+    "title": "5  Resumen de Clases de Complejidad",
+    "section": "",
+    "text": "# ¿Cual es correcto $P\\subseteq NP$ o $NP\\subseteq P$?\n- [x] $P\\subseteq NP$\n- [ ] $NP\\subseteq P$\n\n&gt; Checa las definiciones de P y NP.\n\n# ¿P=NP?\n- [ ] Sí\n- [ ] No\n- [x] No se sabe\n\n&gt; Puede ser, no lo se :/\n\n# Es verdad que $P\\subseteq NP\\cap coNP$?\n- [x] Sí\n- [ ] No\n\n&gt; Invertir la respuesta de un problema en P tambien es polinomial.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Resumen de Clases de Complejidad</span>"
+    ]
+  },
+  {
+    "objectID": "final.html",
+    "href": "final.html",
+    "title": "Quizz Final",
+    "section": "",
+    "text": "Para terminar responde este quizz para comprobar que los conceptos esten claros\n\n# ¿Cual es la diferencia entre P y NP?\n- [ ] P es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing determinista en tiempo acotado por una **constante** y NP es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing no determinista en tiempo acotado por un polinomio en el tamaño de la entrada .\n\n- [x] P es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing determinista en tiempo acotado por un **polinomio** en el tamaño de la entrada y NP es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing no determinista en tiempo acotado por un polinomio en el tamaño de la entrada.\n- [ ] P es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing determinista en tiempo acotado por un polinomio en el tamaño de la entrada y NP es el conjunto de lenguajes que pueden ser decididos por una Máquina de Turing no determinista en tiempo acotado por una **constante**.\n\n&gt; $P \\subseteq NP$\n\n# ¿Que es un verificador?\n- [ ] Un verificador es un algoritmo que resuelve un problema en tiempo polinomial.\n- [x] Un verificador es un algoritmo que verifica si una solución candidata es correcta en tiempo polinomial.\n- [ ] Un verificador es un algoritmo que resuelve un problema en tiempo exponencial.\n\n&gt; Su nombre lo dice.\n\n# Si un lenjuage $L$ esta en P, ¿entonces?\n- [x] $L$ esta en NP\n- [ ] $L$ esta en co-NP\n- [x] $\\overline{L}$ esta en P\n\n&gt; Hay más de una respuesta correcta.\n\n# ¿Que problema no esta en P?\n- [ ] Encontrar el camino más corto en una gráfica\n- [x] Problema de la satisfacibilidad booleana (SAT)\n\n&gt; Recuerda una pregunta en el quizz de P.\n\n# ¿Cual es correcto $P\\subseteq NP$ o $NP\\subseteq P$?\n- [x] $P\\subseteq NP$\n- [ ] $NP\\subseteq P$\n\n&gt; Checa las definiciones de P y NP.\n\n# ¿$P=NP$?\n- [ ] Sí\n- [ ] No\n- [x] No se sabe\n\n&gt; Puede ser, no lo se :/\n\n# Es verdad que $P\\subseteq NP\\cap coNP$?\n- [x] Sí\n- [ ] No\n\n&gt; Invertir la respuesta de un problema en P tambien es polinomial.\n\n\n\n\n\nGeeksforGeeks. 2025. P, NP, CoNP, NP Hard and NP Complete | Complexity Classes. Https://www.geeksforgeeks.org/dsa/types-of-complexity-classes-p-np-conp-np-hard-and-np-complete/.\n\n\nHerrera Avalos, Julio Alejandro. 2026. Notas de Clase: Complejidad Computacional. Apuntes personales.\n\n\nOscar., Constantino Hérnandez. 2026a. Clase Complementos. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026b. Clase NP. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026c. Clase p. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026d. Clasificación de Problemas. Diapositiva. Clase de Complejidad Computacional FC, UNAM.",
+    "crumbs": [
+      "Quizz Final"
+    ]
+  },
+  {
+    "objectID": "index.html#acerca-del-material",
+    "href": "index.html#acerca-del-material",
+    "title": "Clases de Complejidad",
+    "section": "Acerca del material",
+    "text": "Acerca del material\nEn su mayoría nos basmaos en notas y presentaciones de la clase de Complejidad Computacional impartida por el profesor Oscar Hernández Constantino del semestre 2027-1.\n\n\n\n\nGeeksforGeeks. 2025. P, NP, CoNP, NP Hard and NP Complete | Complexity Classes. Https://www.geeksforgeeks.org/dsa/types-of-complexity-classes-p-np-conp-np-hard-and-np-complete/.\n\n\nHerrera Avalos, Julio Alejandro. 2026. Notas de Clase: Complejidad Computacional. Apuntes personales.\n\n\nOscar., Constantino Hérnandez. 2026a. Clase Complementos. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026b. Clase NP. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026c. Clase p. Diapositiva. Clase de Complejidad Computacional FC, UNAM.\n\n\nOscar., Constantino Hérnandez. 2026d. Clasificación de Problemas. Diapositiva. Clase de Complejidad Computacional FC, UNAM.",
+    "crumbs": [
+      "Reporte de Material Extra para la clase de Complejidad Computacional"
     ]
   }
 ]

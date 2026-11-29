@@ -1,6 +1,6 @@
 # Reporte de Material Extra para la clase de Complejidad Computacional  {.unnumbered}
 
-La actividad consiste en realizar un material extra para un tema de nuestra elección, en micaso fue el tema de **Clases de Complejidad**. 
+La actividad consiste en realizar un material extra para un tema de nuestra elección, en mi caso fue el tema de **Clases de Complejidad**. 
 
 ## Quarto
 Quarto es un sistema de publicación científica que permite crear documentos reproducibles mezclando texto plano en Markdown con código ejecutable. Puede ejcutar código en Python, R, Julia, etc. 
@@ -19,3 +19,8 @@ Se uso la IA para mejorar la presentación de nuestra página en Quarto, arregla
 - "Quiero agregar un tipo de quizzes rapidos, donde ponga una pregunta y haya multiples opciones para elegir, como lo implmento?, además que otros tipo de actividades tipo kahoot me recomiendas en quarto"
 - "Usando la librería de quizzcon de Quarto, genera un quizz como ejemplo"
 
+Además se uso la herramienta de Notebook LM, es una herramienta que uso para complemnetar mi estudio en base a notas propias, fotos y libros, me ayude para terminar de explicar conceptos, cosas que no tenia claras o para comprobar dudas que tenía.
+
+## Acerca del material
+
+En su mayoría nos basmaos en notas y presentaciones de la clase de Complejidad Computacional impartida por el profesor Oscar Hernández Constantino del semestre 2027-1. 

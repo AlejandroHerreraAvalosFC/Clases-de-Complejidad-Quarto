@@ -26,7 +26,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -179,8 +198,14 @@ window.Quarto = {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./Resumen.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Resumen de Clases de Complejidad</span></span></a>
+  <a href="./final.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Quizz Final</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
   </div>
 </li>
     </ul>
@@ -244,7 +269,10 @@ window.Quarto = {
 <h2 data-number="3.3" class="anchored" data-anchor-id="definición-alternativa"><span class="header-section-number">3.3</span> Definición Alternativa</h2>
 <p><span class="math inline">\(L\)</span> está en <span class="math inline">\(NP\)</span> si existe un polinomio <span class="math inline">\(p\)</span> y una máquina de Turing <span class="math inline">\(M\)</span> de tiempo polinomial tal que <span class="math inline">\(\forall x \in \{0, 1\}\)</span>, <span class="math display">\[x \in L \iff \exists u \in \{0, 1\}^{p(|x|)} \text{ tal que }M(x, u) = 1\]</span>.</p>
 <blockquote class="blockquote">
-<p><span class="math inline">\(u\)</span> es un certificado, un certificado es una prueba de que <span class="math inline">\(x\)</span> pertenece a <span class="math inline">\(L\)</span>. <span class="math inline">\(M\)</span> es una máquina verificadora, que verifica si el certificado es correcto.</p>
+<p><span class="math inline">\(u\)</span> es un certificado, un certificado es una prueba de que <span class="math inline">\(x\)</span> pertenece a <span class="math inline">\(L\)</span>.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p><span class="math inline">\(M\)</span> es una máquina verificadora, que verifica si el certificado es correcto.</p>
 </blockquote>
 <blockquote class="blockquote">
 <p>Ambas definiciones son equivalentes.</p>
@@ -294,6 +322,29 @@ window.Quarto = {
 </div>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-geeksforgeeks_complexity_classes" class="csl-entry" role="listitem">
+GeeksforGeeks. 2025. <em>P, <span>NP</span>, <span>CoNP</span>, <span>NP</span> Hard and <span>NP</span> Complete | Complexity Classes</em>. <a href="https://www.geeksforgeeks.org/dsa/types-of-complexity-classes-p-np-conp-np-hard-and-np-complete/" class="uri">Https://www.geeksforgeeks.org/dsa/types-of-complexity-classes-p-np-conp-np-hard-and-np-complete/</a>.
+</div>
+<div id="ref-notas_complejidad" class="csl-entry" role="listitem">
+Herrera Avalos, Julio Alejandro. 2026. <em>Notas de Clase: Complejidad Computacional</em>. Apuntes personales.
+</div>
+<div id="ref-p_np" class="csl-entry" role="listitem">
+Martínez Sandoval, Leonardo Ignacio. 2022. <em>Clases de Complejidad y <span>P</span> Vs. <span>NP</span></em>. <a href="https://madi.nekomath.com/P5/ReduccionesPvsNP.html" class="uri">Https://madi.nekomath.com/P5/ReduccionesPvsNP.html</a>.
+</div>
+<div id="ref-Complementos" class="csl-entry" role="listitem">
+Oscar., Constantino Hérnandez. 2026a. <em>Clase Complementos</em>. Diapositiva. Clase de Complejidad Computacional FC, UNAM.
+</div>
+<div id="ref-Clase_NP" class="csl-entry" role="listitem">
+Oscar., Constantino Hérnandez. 2026b. <em>Clase NP</em>. Diapositiva. Clase de Complejidad Computacional FC, UNAM.
+</div>
+<div id="ref-Clase_P" class="csl-entry" role="listitem">
+Oscar., Constantino Hérnandez. 2026c. <em>Clase p</em>. Diapositiva. Clase de Complejidad Computacional FC, UNAM.
+</div>
+<div id="ref-Clas_P" class="csl-entry" role="listitem">
+Oscar., Constantino Hérnandez. 2026d. <em>Clasificación de Problemas</em>. Diapositiva. Clase de Complejidad Computacional FC, UNAM.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->
