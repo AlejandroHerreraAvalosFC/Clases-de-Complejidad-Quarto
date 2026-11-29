@@ -19,7 +19,7 @@ Se uso la IA para mejorar la presentación de nuestra página en Quarto, arregla
 - "Quiero agregar un tipo de quizzes rapidos, donde ponga una pregunta y haya multiples opciones para elegir, como lo implmento?, además que otros tipo de actividades tipo kahoot me recomiendas en quarto"
 - "Usando la librería de quizzcon de Quarto, genera un quizz como ejemplo"
 
-Además se uso la herramienta de Notebook LM, es una herramienta que uso para complemnetar mi estudio en base a notas propias, fotos y libros, me ayude para terminar de explicar conceptos, cosas que no tenia claras o para comprobar dudas que tenía.
+Además se uso la herramienta de Notebook LM, es una herramienta que uso para complementar mi estudio en base a notas propias, fotos y libros, me ayude para terminar de explicar conceptos, cosas que no tenia claras o para comprobar dudas que tenía.
 
 ## Acerca del material
 
