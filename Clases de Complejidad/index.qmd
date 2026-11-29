@@ -23,4 +23,4 @@ Además se uso la herramienta de Notebook LM, es una herramienta que uso para co
 
 ## Acerca del material
 
-En su mayoría nos basmaos en notas y presentaciones de la clase de Complejidad Computacional impartida por el profesor Oscar Hernández Constantino del semestre 2027-1. 
+En su mayoría me base en notas y presentaciones de la clase de Complejidad Computacional impartida por el profesor Oscar Hernández Constantino del semestre 2027-1. 

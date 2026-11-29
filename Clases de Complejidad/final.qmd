@@ -17,11 +17,10 @@ Para terminar responde este quizz para comprobar que los conceptos esten claros
 
 > Su nombre lo dice.
 
-# Si un lenjuage $L$ esta en P, ¿entonces?
-- [x] $L$ esta en NP
-- [ ] $L$ esta en co-NP
+# Si un lenguaje $L$ esta en P, ¿entonces?
+- [x] $L$ esta en NPs
 - [x] $\overline{L}$ esta en P
-
+g
 > Hay más de una respuesta correcta.
 
 # ¿Que problema no esta en P?
